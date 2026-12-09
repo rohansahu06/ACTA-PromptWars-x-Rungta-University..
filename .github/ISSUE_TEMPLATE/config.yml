@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security & API Architecture Docs
+    url: https://github.com/rohansahu06/ACTA-PromptWars-x-Rungta-University/blob/main/docs/SECURITY.md
+    about: Review ACTA security controls and boundaries before opening security-related reports.
